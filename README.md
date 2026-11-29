@@ -1,6 +1,11 @@
 # Luminosity
 
-**Repositorio:** [github.com/wilsondel/luminosity](https://github.com/wilsondel/luminosity)
+**Repositorio:** [github.com/wilsondel/luminosity](https://github.com/wilsondel/luminosity)  
+**Demo:** [luminosity.seenode.app](https://luminosity.seenode.app), desplegada en Seenode
+
+> ⚠️ La demo está publicada **de forma temporal** y puede dejar de estar disponible en cualquier
+> momento. Para usar la app de forma permanente, ejecútala en local siguiendo
+> [Puesta en marcha](#puesta-en-marcha).
 
 App de una sola página para subir imágenes o PDFs, ver su vista previa y
 **clasificarlos (factura / recibo / contrato) extrayendo sus datos en JSON** con un
