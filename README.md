@@ -1,5 +1,7 @@
 # Luminosity
 
+**Repositorio:** [github.com/wilsondel/luminosity](https://github.com/wilsondel/luminosity)
+
 App de una sola página para subir imágenes o PDFs, ver su vista previa y
 **clasificarlos (factura / recibo / contrato) extrayendo sus datos en JSON** con un
 LLM de visión vía [OpenRouter](https://openrouter.ai) (por defecto `deepseek/deepseek-v4.1-flash`).
