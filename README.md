@@ -1,7 +1,8 @@
 # Luminosity
 
 **Repositorio:** [github.com/wilsondel/luminosity](https://github.com/wilsondel/luminosity)  
-**Demo:** [luminosity.seenode.app](https://luminosity.seenode.app), desplegada en Seenode
+**Demo:** [luminosity.seenode.app](https://luminosity.seenode.app), desplegada en Seenode  
+**Video:** [youtu.be/HjkjQP7Zq4o](https://youtu.be/HjkjQP7Zq4o)
 
 > ⚠️ La demo está publicada **de forma temporal** y puede dejar de estar disponible en cualquier
 > momento. Para usar la app de forma permanente, ejecútala en local siguiendo
